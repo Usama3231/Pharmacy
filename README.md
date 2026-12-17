@@ -54,7 +54,7 @@ The tests use a temporary database, so `pharmacy.db` is never changed. The same 
 
 `python backup_db.py` writes `backups/pharmacy_<date>.db` (ignored by Git).
 
-## Collaboration (Sam and Azan)
+## Collaboration (Usama and Azan)
 
 - Work on separate branches (`sam-...`, `azan-...`), not directly on `main`.
 - Commit, push, then open a Pull Request for review before merging.
